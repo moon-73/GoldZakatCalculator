@@ -13,7 +13,7 @@ import androidx.appcompat.widget.Toolbar;
 public class AboutActivity extends AppCompatActivity {
 
     // Replace with your actual GitHub URL
-    private static final String GITHUB_URL = "https://github.com/yourusername/GoldZakatCalculator";
+    private static final String GITHUB_URL = "https://github.com/moon-73/GoldZakatCalculator.git";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {

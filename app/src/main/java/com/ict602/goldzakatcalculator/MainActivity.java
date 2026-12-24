@@ -24,7 +24,7 @@ import java.util.Locale;
 public class MainActivity extends AppCompatActivity {
 
     // Replace this with your real GitHub repository URL before submitting
-    private static final String APP_URL = "https://github.com/moon-73/GoldZakatCalculator";
+    private static final String APP_URL = "https://github.com/moon-73/GoldZakatCalculator.git";
 
     private EditText etWeight, etGoldValue;
     private RadioGroup rgGoldType;
